@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: lora;
+  src: url(./public/Cormorant-VariableFont_wght.ttf);
+}
+.font-lora{
+  font-family: lora;
+  font-weight: 500;
+  @apply tracking-tight
+}
+body{
+  background-color: rgb(252, 248, 241);
+}
+.b-h{
+  @apply text-black/90 text-xl hover:cursor-pointer hover:text-black/50 active:scale-95 transition-all
+}
+.font-uniq{
+  font-weight: 350;
+}
+button{
+  cursor: pointer;
+}
